@@ -1,0 +1,46 @@
+# Local environments and Python caches
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.tox/
+.nox/
+
+# Local configuration and key material
+.env*
+*.properties*
+*.conf
+*.ini
+config.local.*
+config.json
+config.yaml
+config.yml
+*credentials*
+*secrets*
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+.aws/
+
+# Generated files and local tools
+build/
+dist/
+*.egg-info/
+.coverage*
+htmlcov/
+coverage.xml
+*.log
+*.sqlite*
+*.db
+*.jsonl
+*.out
+artifacts/
+.DS_Store
+.idea/
+.vscode/
